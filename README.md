@@ -1,0 +1,67 @@
+<p align="center">
+  <a href="https://cannux.ca/">
+    <img src="https://cannux.ca/images/Tuque.svg" alt="Tuque, the Cannux mascot" width="96">
+  </a>
+</p>
+
+<h1 align="center">cannux-audit</h1>
+
+<p align="center">
+  The signed public ledger of code reviews: which files were reviewed, by whom, and what was found.<br>
+  <a href="https://cannux.ca/">cannux.ca</a> ·
+  <a href="https://github.com/cannux/cannux">Main repository</a> ·
+  <a href="https://cannux.ca/fr/">Français</a>
+</p>
+
+> **Status: not started.** This repository is part of the [Cannux launch plan](https://github.com/cannux/cannux). Nothing here is ready to use yet.
+
+## What it is
+
+The heart of Cannux: a public record of every code review. Each entry records a file's SHA-256 hash, the package and version, the verdict (pass, concern or fail), the scope of the review, the reviewer and the date, and is signed by the reviewer.
+
+Reviews are tied to file contents, not file names. If upstream changes a file, its hash changes and it goes back to unreviewed automatically.
+
+## Using it
+
+The ledger format will be defined in `SPEC.md` (Phase 5). Review starts with the trust root: the compiler toolchain, core libraries, package manager, kernel and bootloader. **Found a security vulnerability?** Report it privately through the [main repository's security policy](https://github.com/cannux/cannux/security/policy) first. It is added to the public ledger once a fix ships.
+
+## Contributing
+
+Contributions are welcome. Please read the [contributing guide](https://github.com/cannux/cannux/blob/main/CONTRIBUTING.md) and the [security policy](https://github.com/cannux/cannux/security/policy) in the main repository. All commits must be signed.
+
+## Licence
+
+[Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0)
+
+---
+
+<details>
+<summary><strong>Français</strong></summary>
+
+<br>
+
+**cannux-audit** : Le registre public et signé des examens de code : quels fichiers ont été examinés, par qui, et ce qui a été trouvé.
+
+> **État : pas encore commencé.** Ce dépôt fait partie du [plan de lancement de Cannux](https://github.com/cannux/cannux). Rien n'est encore prêt à utiliser.
+
+#### Description
+
+Le cœur de Cannux : un registre public de chaque examen de code. Chaque entrée consigne l'empreinte SHA-256 d'un fichier, le paquet et la version, le verdict (conforme, préoccupation ou échec), la portée de l'examen, l'examinateur et la date, et est signée par l'examinateur.
+
+Les examens sont liés au contenu des fichiers, non à leur nom. Si un fichier change en amont, son empreinte change et il redevient automatiquement non examiné.
+
+#### Utilisation
+
+Le format du registre sera défini dans `SPEC.md` (phase 5). L'examen commence par la base de confiance : la chaîne de compilation, les bibliothèques de base, le gestionnaire de paquets, le noyau et le chargeur d'amorçage. **Vous avez trouvé une vulnérabilité?** Signalez-la d'abord en privé selon la [politique de sécurité du dépôt principal](https://github.com/cannux/cannux/security/policy). Elle est ajoutée au registre public une fois corrigée.
+
+#### Contribuer
+
+Les contributions sont les bienvenues. Veuillez lire le [guide de contribution](https://github.com/cannux/cannux/blob/main/CONTRIBUTING.md) et la [politique de sécurité](https://github.com/cannux/cannux/security/policy) du dépôt principal. Toutes les validations (commits) doivent être signées.
+
+#### Licence
+
+[Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0)
+
+</details>
+
+<p align="center"><sub>Part of <a href="https://cannux.ca/">Cannux</a>, a community-run sovereign Canadian Linux distribution · Not affiliated with the Government of Canada</sub></p>
