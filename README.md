@@ -23,15 +23,15 @@ Reviews are tied to file contents, not file names. If upstream changes a file, i
 
 ## Using it
 
-The ledger format will be defined in `SPEC.md` (Phase 5). Review starts with the trust root: the compiler toolchain, core libraries, package manager, kernel and bootloader. **Found a security vulnerability?** Report it privately through the [main repository's security policy](https://github.com/cannux/cannux/security/policy) first. It is added to the public ledger once a fix ships.
+The ledger format will be defined in `SPEC.md` (Phase 5). Review starts with the trust root: the compiler toolchain, core libraries, package manager, kernel and bootloader. **Found a security vulnerability?** Report it privately through the [Cannux security policy](https://github.com/cannux/.github/blob/main/SECURITY.md) first. It is added to the public ledger once a fix ships.
 
 ## Contributing
 
-Contributions are welcome. Please read the [contributing guide](https://github.com/cannux/cannux/blob/main/CONTRIBUTING.md) and the [security policy](https://github.com/cannux/cannux/security/policy) in the main repository. All commits must be signed.
+Contributions are welcome. Please read the [contributing guide](https://github.com/cannux/.github/blob/main/CONTRIBUTING.md) and the [security policy](https://github.com/cannux/.github/blob/main/SECURITY.md) and follow the [code of conduct](https://github.com/cannux/.github/blob/main/CODE_OF_CONDUCT.md). All commits must be signed.
 
 ## Licence
 
-[Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0)
+[Creative Commons Attribution 4.0 International](LICENCE) (CC BY 4.0)
 
 ---
 
@@ -52,15 +52,15 @@ Les examens sont liés au contenu des fichiers, non à leur nom. Si un fichier c
 
 #### Utilisation
 
-Le format du registre sera défini dans `SPEC.md` (phase 5). L'examen commence par la base de confiance : la chaîne de compilation, les bibliothèques de base, le gestionnaire de paquets, le noyau et le chargeur d'amorçage. **Vous avez trouvé une vulnérabilité?** Signalez-la d'abord en privé selon la [politique de sécurité du dépôt principal](https://github.com/cannux/cannux/security/policy). Elle est ajoutée au registre public une fois corrigée.
+Le format du registre sera défini dans `SPEC.md` (phase 5). L'examen commence par la base de confiance : la chaîne de compilation, les bibliothèques de base, le gestionnaire de paquets, le noyau et le chargeur d'amorçage. **Vous avez trouvé une vulnérabilité?** Signalez-la d'abord en privé selon la [politique de sécurité de Cannux](https://github.com/cannux/.github/blob/main/SECURITY.md). Elle est ajoutée au registre public une fois corrigée.
 
 #### Contribuer
 
-Les contributions sont les bienvenues. Veuillez lire le [guide de contribution](https://github.com/cannux/cannux/blob/main/CONTRIBUTING.md) et la [politique de sécurité](https://github.com/cannux/cannux/security/policy) du dépôt principal. Toutes les validations (commits) doivent être signées.
+Les contributions sont les bienvenues. Veuillez lire le [guide de contribution](https://github.com/cannux/.github/blob/main/CONTRIBUTING.md) et la [politique de sécurité](https://github.com/cannux/.github/blob/main/SECURITY.md) et respecter le [code de conduite](https://github.com/cannux/.github/blob/main/CODE_OF_CONDUCT.md). Toutes les validations (commits) doivent être signées.
 
 #### Licence
 
-[Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0)
+[Creative Commons Attribution 4.0 International](LICENCE) (CC BY 4.0)
 
 </details>
 
