@@ -23,7 +23,7 @@ Reviews are tied to file contents, not file names. If upstream changes a file, i
 
 ## Using it
 
-The ledger format will be defined in `SPEC.md` (Phase 5). Review starts with the trust root: the compiler toolchain, core libraries, package manager, kernel and bootloader. **Found a security vulnerability?** Report it privately through the [Cannux security policy](https://github.com/cannux/.github/blob/main/SECURITY.md) first. It is added to the public ledger once a fix ships.
+The ledger format will be defined in `SPEC.md` (Phase 5). Reviewers follow the [reviewer guide](REVIEWER-GUIDE.md): what to look for, how to record a finding, how to sign a ledger entry, and when a finding must go through the security policy instead. Review starts with the trust root: the compiler toolchain, core libraries, package manager, kernel and bootloader. **Found a security vulnerability?** Report it privately through the [Cannux security policy](https://github.com/cannux/.github/blob/main/SECURITY.md) first. It is added to the public ledger once a fix ships.
 
 ## Contributing
 
@@ -52,7 +52,7 @@ Les examens sont liés au contenu des fichiers, non à leur nom. Si un fichier c
 
 #### Utilisation
 
-Le format du registre sera défini dans `SPEC.md` (phase 5). L'examen commence par la base de confiance : la chaîne de compilation, les bibliothèques de base, le gestionnaire de paquets, le noyau et le chargeur d'amorçage. **Vous avez trouvé une vulnérabilité?** Signalez-la d'abord en privé selon la [politique de sécurité de Cannux](https://github.com/cannux/.github/blob/main/SECURITY.md). Elle est ajoutée au registre public une fois corrigée.
+Le format du registre sera défini dans `SPEC.md` (phase 5). Les examinateurs suivent le [guide de l'examinateur](REVIEWER-GUIDE.md) : quoi chercher, comment consigner une constatation, comment signer une entrée au registre, et dans quels cas une constatation doit passer par la politique de sécurité plutôt que par le registre. L'examen commence par la base de confiance : la chaîne de compilation, les bibliothèques de base, le gestionnaire de paquets, le noyau et le chargeur d'amorçage. **Vous avez trouvé une vulnérabilité?** Signalez-la d'abord en privé selon la [politique de sécurité de Cannux](https://github.com/cannux/.github/blob/main/SECURITY.md). Elle est ajoutée au registre public une fois corrigée.
 
 #### Contribuer
 
