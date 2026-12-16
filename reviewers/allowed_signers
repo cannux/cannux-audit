@@ -1,0 +1,6 @@
+# Registered Cannux reviewers and their ledger signing keys (OpenSSH allowed_signers format).
+# See SPEC.md, section 4.2. One line per key:
+#   <github-username> namespaces="cannux-ledger@cannux.ca" <key-type> <public-key>
+# Every reviewer here must also be listed in MAINTAINERS.md:
+#   https://github.com/cannux/.github/blob/main/MAINTAINERS.md
+# Changes to this file require a maintainer's approval.
