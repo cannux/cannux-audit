@@ -1,0 +1,70 @@
+# Checks the audit ledger on every pull request and every push to main (SPEC.md section 6):
+#   1. every entry follows SPEC.md and its signature verifies against reviewers/allowed_signers
+#      (for pull requests, the copy on the base branch)
+#   2. pull requests only ADD entries: signed entries are never edited, renamed or deleted (SPEC.md section 8)
+# Steps 5 of SPEC.md section 6 (signed commit, maintainer-approved pull request) are enforced by the
+# repository's ruleset and CODEOWNERS, not by this workflow.
+name: Verify ledger
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  # The cannux-ledger version used to verify the ledger, pinned to a full commit SHA so the
+  # verifier can't change underneath the ledger. Update it deliberately, in its own pull request.
+  LEDGER_TOOL_REF: d196f0d2999fe86a5b08b24db53169ff065d5935
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the ledger
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          fetch-depth: 0
+          path: audit
+
+      - name: Check out cannux-ledger
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          repository: cannux/cannux-ledger
+          ref: ${{ env.LEDGER_TOOL_REF }}
+          path: tool
+
+      - name: Entries are only added, never changed or removed
+        if: github.event_name == 'pull_request'
+        working-directory: audit
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          changed=$(git diff --name-only --diff-filter=MDRT "$BASE_SHA"...HEAD -- ledger/)
+          if [ -n "$changed" ]; then
+            echo "::error::Signed ledger entries must not be edited, renamed or deleted (SPEC.md section 8). Add a superseding entry instead."
+            echo "$changed"
+            exit 1
+          fi
+
+      # On pull requests, signatures are checked against the reviewer keys already on main, so a
+      # pull request can't register a new key and use it in the same change. Add new reviewers in a
+      # separate pull request first.
+      - name: Choose the reviewer key list
+        working-directory: audit
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            git show "$BASE_SHA:reviewers/allowed_signers" > "$RUNNER_TEMP/allowed_signers"
+          else
+            cp reviewers/allowed_signers "$RUNNER_TEMP/allowed_signers"
+          fi
+
+      - name: Verify every entry
+        run: |
+          ssh -V
+          PYTHONPATH=tool python3 -m cannux_ledger verify --ledger audit \
+            --allowed-signers "$RUNNER_TEMP/allowed_signers" -v
