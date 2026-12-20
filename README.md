@@ -13,7 +13,7 @@
   <a href="https://cannux.ca/fr/">Français</a>
 </p>
 
-> **Status: not started.** This repository is part of the [Cannux launch plan](https://github.com/cannux/cannux). Nothing here is ready to use yet.
+> **Status: ready for the first reviews.** The ledger format ([SPEC.md](SPEC.md)), the [reviewer guide](REVIEWER-GUIDE.md) and the check that verifies every signed entry are in place. No reviews have been recorded yet.
 
 ## What it is
 
@@ -23,7 +23,7 @@ Reviews are tied to file contents, not file names. If upstream changes a file, i
 
 ## Using it
 
-The ledger format will be defined in `SPEC.md` (Phase 5). Reviewers follow the [reviewer guide](REVIEWER-GUIDE.md): what to look for, how to record a finding, how to sign a ledger entry, and when a finding must go through the security policy instead. Review starts with the trust root: the compiler toolchain, core libraries, package manager, kernel and bootloader. **Found a security vulnerability?** Report it privately through the [Cannux security policy](https://github.com/cannux/.github/blob/main/SECURITY.md) first. It is added to the public ledger once a fix ships.
+The ledger format is defined in [`SPEC.md`](SPEC.md), and the [cannux-ledger](https://github.com/cannux/cannux-ledger) tool writes and verifies entries. Reviewers follow the [reviewer guide](REVIEWER-GUIDE.md): what to look for, how to record a finding, how to sign a ledger entry, and when a finding must go through the security policy instead. Review starts with the trust root: the compiler toolchain, core libraries, package manager, kernel and bootloader. **Found a security vulnerability?** Report it privately through the [Cannux security policy](https://github.com/cannux/.github/blob/main/SECURITY.md) first. It is added to the public ledger once a fix ships.
 
 ## Contributing
 
@@ -42,7 +42,7 @@ Contributions are welcome. Please read the [contributing guide](https://github.c
 
 **cannux-audit** : Le registre public et signé des examens de code : quels fichiers ont été examinés, par qui, et ce qui a été trouvé.
 
-> **État : pas encore commencé.** Ce dépôt fait partie du [plan de lancement de Cannux](https://github.com/cannux/cannux). Rien n'est encore prêt à utiliser.
+> **État : prêt pour les premiers examens.** Le format du registre ([SPEC.md](SPEC.md)), le [guide de l'examinateur](REVIEWER-GUIDE.md) et la vérification de chaque entrée signée sont en place. Aucun examen n'a encore été consigné.
 
 #### Description
 
@@ -52,7 +52,7 @@ Les examens sont liés au contenu des fichiers, non à leur nom. Si un fichier c
 
 #### Utilisation
 
-Le format du registre sera défini dans `SPEC.md` (phase 5). Les examinateurs suivent le [guide de l'examinateur](REVIEWER-GUIDE.md) : quoi chercher, comment consigner une constatation, comment signer une entrée au registre, et dans quels cas une constatation doit passer par la politique de sécurité plutôt que par le registre. L'examen commence par la base de confiance : la chaîne de compilation, les bibliothèques de base, le gestionnaire de paquets, le noyau et le chargeur d'amorçage. **Vous avez trouvé une vulnérabilité?** Signalez-la d'abord en privé selon la [politique de sécurité de Cannux](https://github.com/cannux/.github/blob/main/SECURITY.md). Elle est ajoutée au registre public une fois corrigée.
+Le format du registre est défini dans [`SPEC.md`](SPEC.md), et l'outil [cannux-ledger](https://github.com/cannux/cannux-ledger) rédige et vérifie les entrées. Les examinateurs suivent le [guide de l'examinateur](REVIEWER-GUIDE.md) : quoi chercher, comment consigner une constatation, comment signer une entrée au registre, et dans quels cas une constatation doit passer par la politique de sécurité plutôt que par le registre. L'examen commence par la base de confiance : la chaîne de compilation, les bibliothèques de base, le gestionnaire de paquets, le noyau et le chargeur d'amorçage. **Vous avez trouvé une vulnérabilité?** Signalez-la d'abord en privé selon la [politique de sécurité de Cannux](https://github.com/cannux/.github/blob/main/SECURITY.md). Elle est ajoutée au registre public une fois corrigée.
 
 #### Contribuer
 
